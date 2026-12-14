@@ -6,7 +6,7 @@ Welcome to **mikenstudio** — where I share my journey and projects in software
 
 ## 👨‍💻 About Me
 
-🏭 Software engineer at a 3D printing company  
+🏭 Software Engineer at Protolabs 
 🎮 Building games alongside my software work  
 🎓 Computer Science graduate with a strong foundation in full-stack development  
 🚀 Passionate about UI/UX, clean code, and solving real-world problems  
