@@ -1,11 +1,13 @@
-# 👋 Hi, I'm Mike — Developer & Recent CS Graduate
+# 👋 Hi, I'm Mike — Software Engineer & Game Developer
 
-Welcome to **MikeN Studio** — where I share my journey and projects in software development.
+Welcome to **mikenstudio** — where I share my journey and projects in software and game development.
 
 ---
 
 ## 👨‍💻 About Me
 
+🏭 Software engineer at a 3D printing company  
+🎮 Building games alongside my software work  
 🎓 Computer Science graduate with a strong foundation in full-stack development  
 🚀 Passionate about UI/UX, clean code, and solving real-world problems  
 🧠 Experienced in team leadership, agile workflows, and project management  
@@ -13,11 +15,19 @@ Welcome to **MikeN Studio** — where I share my journey and projects in softwar
 
 ---
 
+## 🛠️ Currently Building
+
+**[mikenstudio.com](https://mikenstudio.com)** — my portfolio site and the hub for my projects, including games.
+Built with Spring Boot, Angular, and PostgreSQL.
+
+---
+
 ## 💻 Tech Stack
 
-- **Languages:** Python · Java · JavaScript · SQL
-- **Web Tools:** HTML · CSS · Flask · REST APIs
-- **Dev Tools:** Git · GitHub · VS Code · SQLite · Linux
+- **Languages:** Java · TypeScript · JavaScript · Python · SQL
+- **Frameworks:** Spring Boot · Angular · REST APIs
+- **Data:** PostgreSQL
+- **Dev Tools:** Git · GitHub · GitHub Actions · VS Code · Linux
 - **Other:** Agile · Scrum · Team Collaboration · PM Tools
 
 ---
@@ -27,26 +37,14 @@ Welcome to **MikeN Studio** — where I share my journey and projects in softwar
 🖥️ Portfolio (GitHub Pages):  
 👉 [mikenstudio.github.io](https://mikenstudio.github.io)
 
-📁 Project Showcase (GitHub Repos):  
-👉 [github.com/mikenstudio](https://github.com/mikenstudio)
-
 ---
 
 ## 📫 Connect With Me
 
-- 📧 Email: `miken.studio@gmail.com`
+- 📧 Email: `hello@mikenstudio.com`
 - 💼 LinkedIn: [linkedin.com/in/mike-noel/](https://www.linkedin.com/in/mike-noel/)
 
 ---
 
 > “Code is like humor. When you have to explain it, it’s bad.”  
 > — _Cory House_
-
-<!-- > “If debugging is the process of removing bugs, then programming must be the process of putting them in.”
-> — _Edsger W. Dijkstra_
-
-> “First, solve the problem. Then, write the code.”
-> — _John Johnson_
-
-> “Before software can be reusable it first has to be usable.”
-> — _Ralph Johnson_ -->
